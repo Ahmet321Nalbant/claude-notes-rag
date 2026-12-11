@@ -275,8 +275,9 @@ def run_conversation(messages):
 
 
 def main():
+    question = input("Enter your question: ")
     messages = []
-    add_user_messages(messages, "Explain the steerability of ai? ")
+    add_user_messages(messages, question)
     run_conversation(messages)
 
 if __name__ == "__main__":
