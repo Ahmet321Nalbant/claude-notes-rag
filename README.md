@@ -48,7 +48,7 @@ Then run:
 python main.py
 ```
 
-Right now `main()` asks a fixed question. You can change it to read input from the terminal.
+Program is going to ask for a question. Enter your question.
 
 ## Limitations
 
